@@ -2,8 +2,6 @@
 
 Welcome to the public repository for the Western Region, Order of the Arrow WordPress template. The Western Region consists of 14 sections throughout the Western United States, Hawaii Alaska, and Japan.
 
-## [Changelog](https://github.com/OAWest/wp-theme/wiki/Changelog)
-
 ## Fork Us
 
 If you would like to assist with the development you will need to fork our repository, clone it locally, and then start contributing.
