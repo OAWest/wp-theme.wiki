@@ -3,6 +3,25 @@
 
 ---
 
+2020.10.04
+- Updated jQuery, Bootstrap, Fontawesome, and other JavaScript libraries
+- Added proper separation of header, index, and footer code into atomic parts
+- Added Gutenberg block support
+- Added Default favicon
+- Added Slack and Discord social media icons
+- Fixed Less errors when debugging is turn on
+- Fixed Adhere to WordPress coding standards https://wordpress.org/plugins/theme-check/
+- Fixed 404.php line-spacing
+- Fixed Changed screenshot.PNG to screenshot.jpg
+- Fixed Theme version check is more stable
+- Fixed Close <main> tag on page.php, single.php, and 404.php
+- Fixed Customizer.php
+- Moved images and JavaScript code into assets folder
+- Reduced Menu bar code
+- Removed duplicate remove_action('wp_head', 'wp_generator');
+- Removed duplicate site_icon()
+- Removed unused images
+
 2019.01.27
 - Added Gutenberg Default Colors
 - Fixed Admin Navbar Display Issue
