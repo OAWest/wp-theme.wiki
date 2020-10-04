@@ -1,6 +1,8 @@
 ## Changelog
 [Return to homepage](https://github.com/OAWest/wp-theme)
 
+[View All Releases](https://github.com/OAWest/wp-theme/releases/)
+
 ---
 
 2020.10.04
