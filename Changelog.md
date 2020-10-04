@@ -12,7 +12,7 @@
 - Added Default favicon
 - Added Slack and Discord social media icons
 - Fixed Less errors when debugging is turn on
-- Fixed Adhere to WordPress coding standards https://wordpress.org/plugins/theme-check/
+- Fixed Adhere to [WordPress coding standards](https://wordpress.org/plugins/theme-check/)
 - Fixed 404.php line-spacing
 - Fixed Changed screenshot.PNG to screenshot.jpg
 - Fixed Theme version check is more stable
