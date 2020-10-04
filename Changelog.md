@@ -5,7 +5,7 @@
 
 ---
 
-2020.10.04
+[2020.10.04](https://github.com/OAWest/wp-theme/releases/tag/2020.10.04)
 - Updated jQuery, Bootstrap, Fontawesome, and other JavaScript libraries
 - Added proper separation of header, index, and footer code into atomic parts
 - Added Gutenberg block support
@@ -30,7 +30,7 @@
 - Added Language Support
 - Change the number of posts displayed on the homepage with "Settings -> Reading"
 
-2019.01.21
+[2019.01.21](https://github.com/OAWest/wp-theme/releases/tag/2019.01.21)
 - Custom Login page background
 - Updated Featured Articles Layout
 - CSS Updates
